@@ -1,0 +1,5 @@
+static visualisation show few dimensions and restricted to that wheras interactive visualisation allow users to engage.
+
+for real time data explorations dashboard serve as a tool to slice and dice the data and allows performing detailed analysis on multiple dimensions.
+
+Plotly, Dash provides visual way of communicating and sharing the analysis through application
